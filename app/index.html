@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en-IE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tally: an independent explorer of Ireland's official statistics. Population, counties, jobs, prices and society, each figure with its source and year.">
+  <title>Tally: Ireland, counted</title>
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="modulepreload" href="js/data.js">
+</head>
+<body>
+  <header class="masthead">
+    <a class="brand" href="#/" aria-label="Tally home">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="5" width="3.2" height="22" rx="1.6"/><rect x="9.5" y="5" width="3.2" height="22" rx="1.6"/><rect x="16" y="5" width="3.2" height="22" rx="1.6"/><rect x="22.5" y="5" width="3.2" height="22" rx="1.6"/><rect x="-1" y="14.4" width="34" height="3.2" rx="1.6" transform="rotate(-24 16 16)"/></svg>
+      <span>Tally</span><small>Ireland, counted</small>
+    </a>
+    <button id="menu-button" class="menu-button" aria-controls="site-nav" aria-expanded="false">Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Sections">
+      <a href="#/" data-route="">Overview</a>
+      <a href="#/population" data-route="population">Population</a>
+      <a href="#/counties" data-route="counties">Counties</a>
+      <a href="#/economy" data-route="economy">Economy</a>
+      <a href="#/society" data-route="society">Society</a>
+      <a href="#/sources" data-route="sources">Sources</a>
+    </nav>
+  </header>
+  <main id="view" tabindex="-1"></main>
+  <footer class="footer">
+    <p><strong>Tally</strong> is an independent explorer of published statistics, not an official body. Figures come from the CSO, Eurostat and OSi; see <a href="#/sources">Sources & methods</a>.</p>
+  </footer>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
